@@ -18,7 +18,7 @@ Security research, secure development, and vulnerability analysis.
 | **Google Chrome**<br><sub>2 CVEs</sub> | CSS memory corruption / Media authorization | [`CVE-2026-106398`](https://www.cve.org/CVERecord?id=CVE-2026-106398)<br>[`CVE-2026-112997`](https://www.cve.org/CVERecord?id=CVE-2026-112997) |
 | **Jackson Databind**<br><sub>1 CVE · [write-up ↗](https://caveeroo.dev/research/jackson-databind-polymorphic-validator-bypass/)</sub> | Type validation | [`CVE-2026-54512`](https://github.com/FasterXML/jackson-databind/security/advisories/GHSA-j3rv-43j4-c7qm) |
 | **Joomla**<br><sub>1 CVE</sub> | CORS validation | [`CVE-2026-71573`](https://developer.joomla.org/security-centre/1069-20260802-core-improper-cors-origin-validation.html) |
-| **Linux Kernel**<br><sub>1 ZDI-CAN</sub> | — | `ZDI-CAN-32869` |
+| **Linux Kernel**<br><sub>1 ZDI-CAN</sub> | Undisclosed | `ZDI-CAN-32869` |
 | **Metasploit Framework**<br><sub>1 CVE</sub> | Authentication / fail-open | [`CVE-2026-16895`](https://www.cve.org/CVERecord?id=CVE-2026-16895) |
 | **Microsoft .NET**<br><sub>1 CVE</sub> | Proxy credential disclosure | [`CVE-2026-66822`](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-66822) |
 | **Moodle**<br><sub>1 CVE</sub> | Question bank web service / SQL injection | [`CVE-2026-102578`](https://nvd.nist.gov/vuln/detail/cve-2026-102578) |
